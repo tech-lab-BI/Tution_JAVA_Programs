@@ -47,6 +47,7 @@ public class Q52 {
 			x.display();
 			System.out.println("------------");
 		}
+		incomplete
 //		for(int i=0;i<n;i++) {
 //			s += ob[i].al.get(i);
 //			if(m > s) {

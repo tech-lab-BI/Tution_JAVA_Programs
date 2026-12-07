@@ -11,6 +11,7 @@
 // Output:
 // x = 1 y = 2
 // x = 2 y = 4
+
 package set;
 import java.util.*;
 class Point implements Comparable<Point>{
